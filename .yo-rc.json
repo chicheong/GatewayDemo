@@ -1,0 +1,46 @@
+{
+  "generator-jhipster": {
+    "applicationType": "gateway",
+    "authenticationType": "oauth2",
+    "baseName": "gatewayDemo",
+    "buildTool": "maven",
+    "cacheProvider": null,
+    "clientFramework": "react",
+    "clientTheme": "none",
+    "creationTimestamp": 1791121267207,
+    "cypressAudit": true,
+    "cypressCoverage": null,
+    "databaseType": "sql",
+    "defaultCommand": "app",
+    "devDatabaseType": "mysql",
+    "enableHibernateCache": null,
+    "enableTranslation": true,
+    "entities": [],
+    "feignClient": null,
+    "jhipsterVersion": "9.4.0",
+    "jwtSecretKey": "MDgzOTM2N2YwODI5N2U2N2RiNzQyNzhkZWUyYmY3ZWU5MzJlODFjYWY3ZDFkMmNkYjM4M2Q0MDBjYzU3YTZmNTQ2NGNhZjRiMmI5NTNlN2I1N2U5Mzg4MzZjMTM2MGY5NTA5NTZjODEzMDExZTA4NTFlMmZmMmVhOTQ4ZWVhZTE=",
+    "languages": ["en", "zh-tw"],
+    "microfrontend": true,
+    "microfrontends": [
+      {
+        "baseName": "microserviceDemo"
+      },
+      {
+        "baseName": "microserviceDemo2"
+      }
+    ],
+    "nativeLanguage": "en",
+    "packageName": "com.demo",
+    "prodDatabaseType": "mysql",
+    "promptValues": {
+      "nativeLanguage": "en"
+    },
+    "reactive": true,
+    "searchEngine": "elasticsearch",
+    "serverPort": "8080",
+    "serviceDiscoveryType": "consul",
+    "syncUserWithIdp": true,
+    "testFrameworks": ["gatling", "cypress"],
+    "withAdminUi": true
+  }
+}
