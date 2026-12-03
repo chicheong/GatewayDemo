@@ -23,6 +23,10 @@ const MicroserviceDemo2Routes = React.lazy(() =>
   loadRemote<any>('microservicedemo2/entities-routes').catch(() => import('app/shared/error/error-loading')),
 );
 
+const MicroserviceDemo1Routes = React.lazy(() =>
+  loadRemote<any>('microservicedemo1/entities-routes').catch(() => import('app/shared/error/error-loading')),
+);
+
 const AppRoutes = () => {
   return (
     <div className="view-routes">
@@ -52,6 +56,14 @@ const AppRoutes = () => {
             element={
               <PrivateRoute hasAnyAuthorities={[Authority.USER]}>
                 <MicroserviceDemo2Routes />
+              </PrivateRoute>
+            }
+          />
+          <Route
+            path="microservicedemo1/*"
+            element={
+              <PrivateRoute hasAnyAuthorities={[Authority.USER]}>
+                <MicroserviceDemo1Routes />
               </PrivateRoute>
             }
           />

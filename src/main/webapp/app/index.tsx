@@ -14,6 +14,10 @@ registerRemotes([
     name: 'microservicedemo2',
     entry: '/services/microservicedemo2/mf-manifest.json',
   },
+  {
+    name: 'microservicedemo1',
+    entry: '/services/microservicedemo1/mf-manifest.json',
+  },
 ]);
 
 import AppComponent from 'app/app';

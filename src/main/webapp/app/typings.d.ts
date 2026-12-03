@@ -35,3 +35,13 @@ declare module '@microservicedemo2/entities-menu' {
   const _default: () => import('react').React.JSX.Element;
   export default _default;
 }
+
+declare module '@microservicedemo1/entities-routes' {
+  const _default: () => import('react').React.JSX.Element;
+  export default _default;
+}
+
+declare module '@microservicedemo1/entities-menu' {
+  const _default: () => import('react').React.JSX.Element;
+  export default _default;
+}

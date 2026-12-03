@@ -15,6 +15,10 @@ const MicroserviceDemo2EntitiesMenuItems = React.lazy(async () =>
   loadRemote<any>('microservicedemo2/entities-menu').catch(() => import('app/shared/error/error-loading')),
 );
 
+const MicroserviceDemo1EntitiesMenuItems = React.lazy(async () =>
+  loadRemote<any>('microservicedemo1/entities-menu').catch(() => import('app/shared/error/error-loading')),
+);
+
 export const EntitiesMenu = () => (
   <NavDropdown
     icon="th-list"
@@ -31,6 +35,9 @@ export const EntitiesMenu = () => (
     </Suspense>
     <Suspense fallback={<div>loading...</div>}>
       <MicroserviceDemo2EntitiesMenuItems />
+    </Suspense>
+    <Suspense fallback={<div>loading...</div>}>
+      <MicroserviceDemo1EntitiesMenuItems />
     </Suspense>
   </NavDropdown>
 );
